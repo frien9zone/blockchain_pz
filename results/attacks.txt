@@ -1,0 +1,31 @@
+$ python attacks.py
+[1] MODIFY OLD TRANSACTION
+Before: (True, 'Chain valid')
+Changed block 2 payment amount: 10 -> 20
+After: (False, 'Block 2: Merkle root mismatch')
+PASS
+
+[2] MODIFY AND RE-MINE OLD BLOCK
+Changed amount and recomputed Merkle root + valid PoW.
+Old hash: 00398ad9e65a58c83c...
+New hash: 00a61e4f8f5630384d...
+Next block still refers to: 00398ad9e65a58c83c...
+Validation: (False, 'Block 3: broken previous hash')
+PASS
+
+[3] FORGED SIGNATURE
+Replaced valid Ed25519 signature with 64 zero bytes.
+Submission: (False, 'Invalid signature')
+PASS
+
+[4] DOUBLE SPEND
+Confirmed balance: 50
+First payment of 50 (nonce 1): (True, 'Accepted')
+Second payment of 50 (nonce 2): (False, 'Insufficient balance')
+Pending transactions: 1
+PASS
+
+[5] REPLAY CONFIRMED TRANSACTION
+Confirmed payment nonce: 1
+Resubmitted the exact same signed transaction: (False, 'Invalid nonce (confirmed/pending duplicate)')
+PASS

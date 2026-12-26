@@ -1,0 +1,30 @@
+test_01_signature (test_chain.ChainTests.test_01_signature) ... ok
+test_02_canonical (test_chain.ChainTests.test_02_canonical) ... ok
+test_03_balance (test_chain.ChainTests.test_03_balance) ... ok
+test_04_double_spend (test_chain.ChainTests.test_04_double_spend) ... ok
+test_05_nonce (test_chain.ChainTests.test_05_nonce) ... ok
+test_06_duplicate (test_chain.ChainTests.test_06_duplicate) ... ok
+test_07_merkle_even (test_chain.ChainTests.test_07_merkle_even) ... ok
+test_08_merkle_odd (test_chain.ChainTests.test_08_merkle_odd) ... ok
+test_09_pow_reward_fees (test_chain.ChainTests.test_09_pow_reward_fees) ... ok
+test_10_genesis_identical (test_chain.ChainTests.test_10_genesis_identical) ... ok
+test_11_persistence (test_chain.ChainTests.test_11_persistence) ... ok
+test_12_tamper_amount (test_chain.ChainTests.test_12_tamper_amount) ... ok
+test_13_rehashed_old_block (test_chain.ChainTests.test_13_rehashed_old_block) ... ok
+test_14_forged_signature (test_chain.ChainTests.test_14_forged_signature) ... ok
+test_15_confirmed_replay (test_chain.ChainTests.test_15_confirmed_replay) ... ok
+test_16_difficulty_adjustment (test_chain.ChainTests.test_16_difficulty_adjustment) ... ok
+test_17_reorg_orphan (test_chain.ChainTests.test_17_reorg_orphan) ... ok
+test_18_cumulative_work_not_length (test_chain.ChainTests.test_18_cumulative_work_not_length) ... ok
+test_19_merkle_proof (test_chain.ChainTests.test_19_merkle_proof) ... ok
+test_20_fee_priority_and_limit (test_chain.ChainTests.test_20_fee_priority_and_limit) ... ok
+test_21_excess_reward (test_chain.ChainTests.test_21_excess_reward) ... ok
+test_22_wrong_difficulty (test_chain.ChainTests.test_22_wrong_difficulty) ... ok
+test_23_pending_incoming_not_spendable (test_chain.ChainTests.test_23_pending_incoming_not_spendable) ... ok
+test_24_invalid_file (test_chain.ChainTests.test_24_invalid_file) ... ok
+test_25_light_client (test_chain.ChainTests.test_25_light_client) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.475s
+
+OK

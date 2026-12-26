@@ -1,0 +1,38 @@
+[
+  {
+    "difficulty": 1,
+    "runs": 10,
+    "mean_seconds": 3.428210002311971e-05,
+    "stdev_seconds": 3.940266501353856e-05,
+    "min_seconds": 2.9650000215042382e-06,
+    "max_seconds": 0.00011931800008824212,
+    "mean_attempts": 8.6
+  },
+  {
+    "difficulty": 2,
+    "runs": 10,
+    "mean_seconds": 0.0004651183999385466,
+    "stdev_seconds": 0.0004616828335077368,
+    "min_seconds": 3.0916000014258316e-05,
+    "max_seconds": 0.0013742619998993177,
+    "mean_attempts": 174.8
+  },
+  {
+    "difficulty": 3,
+    "runs": 10,
+    "mean_seconds": 0.011201219200006562,
+    "stdev_seconds": 0.008194754982868155,
+    "min_seconds": 0.00219286300011845,
+    "max_seconds": 0.0272094689998994,
+    "mean_attempts": 4344.5
+  },
+  {
+    "difficulty": 4,
+    "runs": 10,
+    "mean_seconds": 0.09430222619996584,
+    "stdev_seconds": 0.07319410334735442,
+    "min_seconds": 0.03694808699992791,
+    "max_seconds": 0.2659602079997967,
+    "mean_attempts": 36160.4
+  }
+]

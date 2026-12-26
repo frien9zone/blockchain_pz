@@ -1,0 +1,4 @@
+d=1: n=10; mean=0.000034s; SD=0.000039s; mean attempts=8.6
+d=2: n=10; mean=0.000465s; SD=0.000462s; mean attempts=174.8
+d=3: n=10; mean=0.011201s; SD=0.008195s; mean attempts=4344.5
+d=4: n=10; mean=0.094302s; SD=0.073194s; mean attempts=36160.4

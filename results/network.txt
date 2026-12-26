@@ -1,0 +1,30 @@
+$ python network.py demo
+Three independent node PIDs: 12, 13, 14
+Connected local network:
+  8001: height=0 work=0 tip=00f6e2253fa4a0... mempool=0
+  8002: height=0 work=0 tip=00f6e2253fa4a0... mempool=0
+  8003: height=0 work=0 tip=00f6e2253fa4a0... mempool=0
+Signed transaction propagated to all mempools:
+  8001: height=1 work=256 tip=0066b6806bd4b0... mempool=1
+  8002: height=1 work=256 tip=0066b6806bd4b0... mempool=1
+  8003: height=1 work=256 tip=0066b6806bd4b0... mempool=1
+Common block and synchronized chains:
+  8001: height=2 work=512 tip=00ceeaf5dc9c76... mempool=0
+  8002: height=2 work=512 tip=00ceeaf5dc9c76... mempool=0
+  8003: height=2 work=512 tip=00ceeaf5dc9c76... mempool=0
+All nodes validate: [True, True, True]
+Light client: headers=3 full_blocks=0 proof_valid=True
+--- FORK ---
+Node 8003 isolated from nodes 8001 and 8002.
+Divergent branches after mining:
+  8001: height=4 work=1024 tip=003433a74b2ab7... mempool=0
+  8002: height=4 work=1024 tip=003433a74b2ab7... mempool=0
+  8003: height=3 work=768 tip=00d19250c37e86... mempool=0
+Node 8003 sync: {'ok': True, 'adopted': True, 'height': 4, 'work': 1024, 'mempool': 1}
+After reconnection and greater-work selection:
+  8001: height=4 work=1024 tip=003433a74b2ab7... mempool=0
+  8002: height=4 work=1024 tip=003433a74b2ab7... mempool=0
+  8003: height=4 work=1024 tip=003433a74b2ab7... mempool=1
+Orphaned transaction returned to mempool: e7552546386c75fa9022...
+All nodes validate: [True, True, True]
+PASS: synchronized, fork resolved, orphan restored.
